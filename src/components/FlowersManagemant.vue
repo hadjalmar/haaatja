@@ -26,7 +26,22 @@ import { Getflowers } from './flowers';
             async PostFlowers(){
 
             }
+        },
+        computed:{
+            CAlculatedAngi(){
+                let changeangio = 0;
+                for (let index = 0; index < this.flowers.length; index++) {
+                    if(this.flowers[i].isAngiosperm === true) changeangio++;
+                    
+                }
+                return changeangio;
+            },
+            allflowersCount(){
+                return this.flowers.length
+            }
         }
     }
 </script>
-<template></template>
+<template>
+
+</template>
